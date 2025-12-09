@@ -1,4 +1,4 @@
-Make sure you have installed c++ compiler, e.g mingw.
+Make sure you have installed a C++ compiler, e.g GCC.
 
 ### For Windows
 
